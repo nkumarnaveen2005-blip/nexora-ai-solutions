@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora AI Solutions | Intelligent Web Platforms &amp; Applied AI Solutions</title>
+  <meta name="description" content="Nexora AI Solutions builds custom websites, applied AI &amp; ML integrations, Figma UI/UX design systems, and Cloud &amp; Supabase backends. Founded by Naveen Kumar N in Chennai, India." />
+  <meta name="keywords" content="Nexora AI Solutions, Custom Website Development, Applied AI Integration, Machine Learning, Figma UI/UX Design Systems, Supabase Backend, Chennai Web Developer, Naveen Kumar N" />
+  <meta name="author" content="Naveen Kumar N — Nexora AI Solutions" />
+  <meta name="theme-color" content="#0B1F33" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nexora AI Solutions | Intelligent Web Platforms &amp; Applied AI Solutions" />
+  <meta property="og:description" content="Custom web engineering, applied AI/ML workflows, Figma design systems, and Supabase cloud backends from Chennai, India." />
+  <meta property="og:url" content="https://nkumarnaveen2005-blip.github.io/nexora-ai-solutions/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nexora AI Solutions" />
+  <meta name="twitter:description" content="Intelligent Web Platforms &amp; Applied AI Solutions — founded by Naveen Kumar N, Chennai." />
+
+  <link rel="canonical" href="https://nkumarnaveen2005-blip.github.io/nexora-ai-solutions/" />
+
+  <!-- Typography: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Nexora AI Solutions",
+      "description": "Custom website development, applied AI & ML integration, Figma UI/UX design systems, and cloud & Supabase backend engineering.",
+      "founder": {
+        "@type": "Person",
+        "name": "Naveen Kumar N"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      },
+      "email": "mailto:nkumarnaveen2005@gmail.com",
+      "telephone": "+91-75503-26555",
+      "url": "https://nkumarnaveen2005-blip.github.io/nexora-ai-solutions/",
+      "sameAs": [
+        "https://github.com/nkumarnaveen2005-blip",
+        "https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Ecosystem Bar -->
+  <div class="ecosystem-bar">
+    <div class="container ecosystem-bar-inner">
+      <a href="https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/" class="hub-back-link" target="_blank" rel="noopener noreferrer">
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to Nexora Digital Hub</span>
+      </a>
+      <div class="ecosystem-meta">
+        <span>Chennai, Tamil Nadu</span>
+        <span class="sep" aria-hidden="true">&bull;</span>
+        <a href="tel:07550326555">+91 75503 26555</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Nexora AI Solutions Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="25" height="25" rx="6" stroke="#C9A96E" stroke-width="1.75"/>
+            <path d="M8.5 19.5V8.5L19.5 19.5V8.5" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19.5" cy="8.5" r="2" fill="#087F8C"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Nexora</span>
+          <span class="brand-sub">AI Solutions</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#web-development">Web Development</a></li>
+          <li><a href="#ai-solutions">AI Solutions</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#enquiry" class="btn btn-primary btn-sm">Request Quote</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Mobile Navigation"
+    hidden
+  >
+    <div class="drawer-header">
+      <span class="brand-text">
+        <span class="brand-name">Nexora</span>
+        <span class="brand-sub">AI Solutions</span>
+      </span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile Menu Links">
+      <ul>
+        <li><a href="#home" class="drawer-link">Home</a></li>
+        <li><a href="#services" class="drawer-link">Services</a></li>
+        <li><a href="#web-development" class="drawer-link">Web Development</a></li>
+        <li><a href="#ai-solutions" class="drawer-link">AI Solutions</a></li>
+        <li><a href="#projects" class="drawer-link">Projects</a></li>
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <a href="#enquiry" class="btn btn-primary btn-block drawer-link">Request Quote</a>
+      <a href="https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/" class="btn btn-outline-light btn-block" target="_blank" rel="noopener noreferrer">
+        &larr; Nexora Digital Hub
+      </a>
+      <div class="drawer-contact">
+        <a href="tel:07550326555">+91 75503 26555</a>
+        <a href="mailto:nkumarnaveen2005@gmail.com">nkumarnaveen2005@gmail.com</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- 1. Hero Banner -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content fade-in">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Chennai-Based Web &amp; AI Engineering Studio</span>
+          </div>
+          <h1>Intelligent Web Platforms &amp; Applied AI Solutions</h1>
+          <p class="hero-lead">
+            Nexora AI Solutions designs and engineers responsive web applications, applied machine learning workflows, structured Figma UI/UX systems, and scalable Supabase cloud backends tailored for modern organizations.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#enquiry" class="btn btn-primary btn-lg">Request a Project Quote</a>
+            <a href="#projects" class="btn btn-outline-light btn-lg">View Delivered Work</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Core Engineering Pillars">
+            <li>
+              <span class="highlight-label">Web Architecture</span>
+              <span class="highlight-value">Responsive, SEO-Ready Builds</span>
+            </li>
+            <li>
+              <span class="highlight-label">Applied AI &amp; ML</span>
+              <span class="highlight-value">Practical Workflow Automation</span>
+            </li>
+            <li>
+              <span class="highlight-label">Design &amp; Cloud</span>
+              <span class="highlight-value">Figma Systems + Supabase</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-panel fade-in" aria-label="Solution Blueprint Overview">
+          <div class="blueprint-card">
+            <div class="blueprint-header">
+              <span class="blueprint-badge">NEXORA ARCHITECTURE</span>
+              <span class="blueprint-status">Full-Stack Delivery</span>
+            </div>
+            <div class="blueprint-layers">
+              <div class="blueprint-row">
+                <span class="layer-index">01</span>
+                <div>
+                  <h3>UI/UX Design Systems</h3>
+                  <p>Component libraries, accessible tokens &amp; responsive prototypes in Figma.</p>
+                </div>
+              </div>
+              <div class="blueprint-row">
+                <span class="layer-index">02</span>
+                <div>
+                  <h3>Custom Web Engineering</h3>
+                  <p>Semantic HTML/CSS/JS, modern frontends, fast page loads &amp; technical SEO.</p>
+                </div>
+              </div>
+              <div class="blueprint-row">
+                <span class="layer-index">03</span>
+                <div>
+                  <h3>Applied AI &amp; ML Layer</h3>
+                  <p>Intelligent search, document workflows, classification &amp; API-driven models.</p>
+                </div>
+              </div>
+              <div class="blueprint-row">
+                <span class="layer-index">04</span>
+                <div>
+                  <h3>Cloud &amp; Supabase Backend</h3>
+                  <p>PostgreSQL schemas, auth, row-level security &amp; edge API endpoints.</p>
+                </div>
+              </div>
+            </div>
+            <div class="blueprint-footer">
+              <span>Direct Founder-Led Execution</span>
+              <a href="#services" class="text-link">Explore Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Core Services -->
+    <section class="section section-ivory" id="services">
+      <div class="container">
+        <div class="section-head fade-in">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2>End-to-End Digital Engineering Services</h2>
+          <p>Four focused disciplines designed to take your product from initial wireframe to production-grade web and AI deployment.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card fade-in">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Custom Website Development</h3>
+            <p>High-clarity corporate websites, healthcare portals, and interactive web applications engineered for speed, accessibility, and multi-device responsiveness.</p>
+            <ul class="service-points">
+              <li>Responsive desktop, tablet &amp; mobile layouts</li>
+              <li>Semantic markup &amp; structured SEO metadata</li>
+              <li>Clean, maintainable frontend codebases</li>
+            </ul>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a4 4 0 0 1 4 4v2h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2v2a4 4 0 0 1-8 0v-2H6a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h2V6a4 4 0 0 1 4-4z"></path>
+                <circle cx="9.5" cy="11.5" r="1"></circle>
+                <circle cx="14.5" cy="11.5" r="1"></circle>
+              </svg>
+            </div>
+            <h3>Applied AI &amp; ML Integration</h3>
+            <p>Practical machine learning pipelines, LLM-assisted interfaces, and predictive decision tools integrated directly into business workflows and web dashboards.</p>
+            <ul class="service-points">
+              <li>Custom ML model inference &amp; API integration</li>
+              <li>Intelligent triage, assistants &amp; summarization</li>
+              <li>Evaluation-focused, transparent AI pipelines</li>
+            </ul>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+              </svg>
+            </div>
+            <h3>UI/UX Design Systems (Figma)</h3>
+            <p>Cohesive visual identities, reusable Figma component libraries, and accessible user journeys that bridge design intent with production code.</p>
+            <ul class="service-points">
+              <li>Tokenized typography, color &amp; spacing systems</li>
+              <li>Interactive wireframes &amp; clickable user flows</li>
+              <li>WCAG-conscious contrast &amp; usability standards</li>
+            </ul>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Cloud &amp; Supabase Backend</h3>
+            <p>Reliable PostgreSQL database modeling, authentication, role-based access policies, storage buckets, and serverless cloud functions.</p>
+            <ul class="service-points">
+              <li>PostgreSQL schema &amp; Row-Level Security (RLS)</li>
+              <li>Authentication, form persistence &amp; REST/RPC APIs</li>
+              <li>Static &amp; cloud hosting deployment pipelines</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3A. Website Development Breakdown -->
+    <section class="section section-white" id="web-development">
+      <div class="container">
+        <div class="split-header fade-in">
+          <div>
+            <span class="section-kicker">Discipline 01</span>
+            <h2>Website Development Breakdown</h2>
+          </div>
+          <p class="split-header-desc">
+            Every site is engineered from clean foundations—prioritizing clarity for visitors, crawlability for search engines, and effortless maintenance for your team.
+          </p>
+        </div>
+
+        <div class="breakdown-grid">
+          <div class="breakdown-card fade-in">
+            <div class="breakdown-top">
+              <span class="tag-gold">Business &amp; Clinical Portals</span>
+              <span class="step-num">01</span>
+            </div>
+            <h3>Multi-Section Brand &amp; Service Platforms</h3>
+            <p>Structured information architecture tailored to clinics, consultancies, and growing businesses that need credibility and clear conversion paths.</p>
+            <div class="spec-list">
+              <span>Service Catalogs</span>
+              <span>Appointment &amp; Quote Flows</span>
+              <span>Local SEO Schema</span>
+            </div>
+          </div>
+
+          <div class="breakdown-card fade-in">
+            <div class="breakdown-top">
+              <span class="tag-gold">Performance &amp; Responsiveness</span>
+              <span class="step-num">02</span>
+            </div>
+            <h3>Mobile-First Fluid Grid Engineering</h3>
+            <p>Adaptive layouts across desktop monitors, tablets, and smartphones with accessible keyboard navigation, drawers, and zero horizontal overflow.</p>
+            <div class="spec-list">
+              <span>CSS Grid &amp; Flexbox</span>
+              <span>Accessible ARIA Controls</span>
+              <span>Fast Initial Render</span>
+            </div>
+          </div>
+
+          <div class="breakdown-card fade-in">
+            <div class="breakdown-top">
+              <span class="tag-gold">Interactive Frontend</span>
+              <span class="step-num">03</span>
+            </div>
+            <h3>Validated Forms &amp; Client Logic</h3>
+            <p>Client-side validation, state feedback, modals, and smooth scroll-triggered animations built without bloated runtime dependencies.</p>
+            <div class="spec-list">
+              <span>Inline Field Validation</span>
+              <span>Modal &amp; Drawer UX</span>
+              <span>Modular Vanilla JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. Applied AI Solutions Breakdown -->
+    <section class="section section-navy" id="ai-solutions">
+      <div class="container">
+        <div class="split-header split-header-light fade-in">
+          <div>
+            <span class="section-kicker section-kicker-gold">Discipline 02</span>
+            <h2>Applied AI Solutions Breakdown</h2>
+          </div>
+          <p class="split-header-desc">
+            We focus on measurable, grounded AI integrations—connecting reliable machine learning models and language workflows directly to real web interfaces.
+          </p>
+        </div>
+
+        <div class="breakdown-grid">
+          <div class="breakdown-card breakdown-card-dark fade-in">
+            <div class="breakdown-top">
+              <span class="tag-teal">Conversational &amp; Triage</span>
+              <span class="step-num">AI-01</span>
+            </div>
+            <h3>Domain-Focused Assistant Interfaces</h3>
+            <p>Structured web chat and enquiry routing helpers designed around your actual service catalog, FAQs, and escalation rules—with clear human handoff.</p>
+            <div class="spec-list spec-list-dark">
+              <span>Prompt Guardrails</span>
+              <span>Knowledge Grounding</span>
+              <span>Lead Qualification</span>
+            </div>
+          </div>
+
+          <div class="breakdown-card breakdown-card-dark fade-in">
+            <div class="breakdown-top">
+              <span class="tag-teal">Predictive &amp; Analytical ML</span>
+              <span class="step-num">AI-02</span>
+            </div>
+            <h3>Machine Learning Pipelines &amp; Dashboards</h3>
+            <p>Data preprocessing, supervised classification/regression workflows, and clear visual dashboards to interpret model outputs responsibly.</p>
+            <div class="spec-list spec-list-dark">
+              <span>Python / Scikit-Learn</span>
+              <span>Model Evaluation</span>
+              <span>REST Inference APIs</span>
+            </div>
+          </div>
+
+          <div class="breakdown-card breakdown-card-dark fade-in">
+            <div class="breakdown-top">
+              <span class="tag-teal">Data &amp; Cloud Sync</span>
+              <span class="step-num">AI-03</span>
+            </div>
+            <h3>Supabase Vector &amp; Document Workflows</h3>
+            <p>Store structured records, user submissions, and searchable embeddings securely in PostgreSQL with pgvector and authenticated API access.</p>
+            <div class="spec-list spec-list-dark">
+              <span>PostgreSQL + pgvector</span>
+              <span>Edge Functions</span>
+              <span>Row-Level Security</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Delivered Work (Real Links Only) -->
+    <section class="section section-ivory" id="projects">
+      <div class="container">
+        <div class="section-head fade-in">
+          <span class="section-kicker">Delivered Portfolio</span>
+          <h2>Featured Live Work</h2>
+          <p>Explore live web platforms and engineering showcases built and published within the Nexora ecosystem.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card fade-in">
+            <div class="project-banner project-banner-1">
+              <span class="project-category">Healthcare Web Platform</span>
+              <span class="project-badge">Live Production</span>
+            </div>
+            <div class="project-body">
+              <h3>Smilix Dental Multispeciality Hospital</h3>
+              <p>A comprehensive clinical website featuring dental speciality breakdowns, doctor credentials, patient-friendly layout, and structured appointment enquiry workflows.</p>
+              <div class="project-tags">
+                <span>Responsive Web</span>
+                <span>Healthcare UX</span>
+                <span>Appointment Flow</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://nkumarnaveen2005-blip.github.io/smilix-dental-hospital/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Visit Live Site &nearr;
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-modal="smilix">
+                  Technical Scope
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card fade-in">
+            <div class="project-banner project-banner-2">
+              <span class="project-category">Developer Identity</span>
+              <span class="project-badge">Live Production</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Developer Portfolio</h3>
+              <p>Engineering portfolio of founder Naveen Kumar N showcasing full-stack web craftsmanship, technical skills, academic &amp; project milestones, and direct contact channels.</p>
+              <div class="project-tags">
+                <span>UI/UX Architecture</span>
+                <span>Frontend Craft</span>
+                <span>SEO Metadata</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://nkumarnaveen2005-blip.github.io/portfolio/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Visit Live Site &nearr;
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-modal="portfolio">
+                  Technical Scope
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card fade-in">
+            <div class="project-banner project-banner-3">
+              <span class="project-category">AI &amp; ML Engineering</span>
+              <span class="project-badge">Live Production</span>
+            </div>
+            <div class="project-body">
+              <h3>AI/ML Research &amp; Engineering Showcase</h3>
+              <p>Dedicated showcase presenting applied machine learning projects, problem statements, model architectures, and reproducible technical documentation.</p>
+              <div class="project-tags">
+                <span>Applied ML</span>
+                <span>Model Workflows</span>
+                <span>Interactive Docs</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://nkumarnaveen2005-blip.github.io/aiml-projects-showcase/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Visit Live Site &nearr;
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-modal="aiml">
+                  Technical Scope
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. About Nexora AI Solutions -->
+    <section class="section section-white" id="about">
+      <div class="container about-layout">
+        <div class="about-narrative fade-in">
+          <span class="section-kicker">About the Studio</span>
+          <h2>Founded in Chennai with an Engineering-First Mindset</h2>
+          <p>
+            <strong>Nexora AI Solutions</strong> was founded by <strong>Naveen Kumar N</strong> in Chennai, Tamil Nadu, India, to help businesses, clinics, and independent creators bridge the gap between clean web design and practical AI engineering.
+          </p>
+          <p>
+            Rather than over-promising buzzwords, we focus on transparent architecture: well-structured interfaces designed in Figma, fast standards-compliant frontend code, dependable Supabase data layers, and purposeful AI features that solve concrete operational needs.
+          </p>
+          <div class="about-principles">
+            <div class="principle-item">
+              <h4>Direct Founder Collaboration</h4>
+              <p>Work directly with the engineer designing and shipping your platform—no opaque handoffs.</p>
+            </div>
+            <div class="principle-item">
+              <h4>Clean, Maintainable Delivery</h4>
+              <p>Readable codebases, documented schemas, and responsive layouts built to last.</p>
+            </div>
+          </div>
+          <div class="about-links">
+            <a href="https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/" class="btn btn-outline-navy" target="_blank" rel="noopener noreferrer">
+              Explore Nexora Digital Hub &nearr;
+            </a>
+            <a href="https://github.com/nkumarnaveen2005-blip" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+              View GitHub Profile &nearr;
+            </a>
+          </div>
+        </div>
+
+        <div class="about-process fade-in">
+          <div class="process-card">
+            <h3>How Projects Move From Brief to Launch</h3>
+            <ol class="process-steps">
+              <li>
+                <span class="process-num">1</span>
+                <div>
+                  <h4>Discovery &amp; Technical Scoping</h4>
+                  <p>Align on business objectives, target audience, required pages, and AI/backend feasibility.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">2</span>
+                <div>
+                  <h4>Figma Wireframes &amp; Visual System</h4>
+                  <p>Define layout hierarchy, brand typography, color tokens, and responsive breakpoints.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">3</span>
+                <div>
+                  <h4>Full-Stack &amp; AI Implementation</h4>
+                  <p>Build responsive frontend components, Supabase schemas, and applied AI workflows.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">4</span>
+                <div>
+                  <h4>Verification &amp; Deployment</h4>
+                  <p>Cross-device QA, accessibility and SEO checks, followed by clean production launch.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Client Enquiry Form -->
+    <section class="section section-ivory" id="enquiry">
+      <div class="container enquiry-layout">
+        <div class="enquiry-intro fade-in">
+          <span class="section-kicker">Start a Conversation</span>
+          <h2>Request a Project Quote</h2>
+          <p>
+            Share your goals, timeline, and service requirements. Once validated, you will receive an instant reference summary that you can also forward directly via WhatsApp or Email.
+          </p>
+          <div class="enquiry-assurances">
+            <div class="assurance-box">
+              <strong>Clear Scope &amp; Honest Timelines</strong>
+              <span>Realistic milestones tailored to your feature requirements.</span>
+            </div>
+            <div class="assurance-box">
+              <strong>Flexible Engagement</strong>
+              <span>Available for standalone websites, Figma systems, AI integrations, or full-stack builds.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="enquiry-card fade-in">
+          <!-- Form View -->
+          <form id="enquiry-form" novalidate aria-labelledby="enquiry-form-title">
+            <h3 id="enquiry-form-title" class="form-title">Client Enquiry Form</h3>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="client-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g., Dr. Priya Sundaram"
+                  required
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="client-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@organization.com"
+                  required
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="client-phone">Phone / WhatsApp Number <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="client-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="+91 98765 43210"
+                  required
+                />
+                <span class="field-error" id="error-phone" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="client-service">Service Needed <span class="req" aria-hidden="true">*</span></label>
+                <select id="client-service" name="service" required>
+                  <option value="">Select a primary service...</option>
+                  <option value="Custom Website Development">Custom Website Development</option>
+                  <option value="Applied AI & ML Integration">Applied AI &amp; ML Integration</option>
+                  <option value="UI/UX Design Systems (Figma)">UI/UX Design Systems (Figma)</option>
+                  <option value="Cloud & Supabase Backend">Cloud &amp; Supabase Backend</option>
+                  <option value="End-to-End Web + AI Platform">End-to-End Web + AI Platform</option>
+                </select>
+                <span class="field-error" id="error-service" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field form-field-full">
+              <label for="client-brief">Project Brief <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="client-brief"
+                name="brief"
+                rows="4"
+                placeholder="Briefly describe your business, key pages or AI features needed, and your target timeline..."
+                required
+              ></textarea>
+              <div class="field-meta">
+                <span class="field-error" id="error-brief" role="alert"></span>
+                <span class="char-hint" id="brief-count">0 / 1000</span>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Validate &amp; Generate Enquiry Reference
+              </button>
+              <p class="form-disclaimer">
+                Note: This site validates your enquiry client-side. No personal data is transmitted to an external server unless connected to a backend endpoint.
+              </p>
+            </div>
+          </form>
+
+          <!-- Instant Reference Confirmation Screen -->
+          <div id="enquiry-confirmation" class="confirmation-screen" hidden tabindex="-1" aria-live="polite">
+            <div class="confirmation-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Enquiry Validated &amp; Reference Generated</h3>
+            <p class="confirmation-notice">
+              <strong>Client-Side Confirmation:</strong> Your enquiry passed validation and a local reference ID has been generated for this session. Because this website is currently a static frontend without a connected backend server, please send your brief via WhatsApp or Email below to reach Naveen Kumar N directly.
+            </p>
+
+            <div class="reference-box">
+              <div class="ref-row">
+                <span class="ref-label">Reference ID</span>
+                <strong class="ref-code" id="confirm-ref-id">NXA-000000-0000</strong>
+              </div>
+              <div class="ref-row">
+                <span class="ref-label">Submitted At</span>
+                <span id="confirm-timestamp">—</span>
+              </div>
+              <div class="ref-row">
+                <span class="ref-label">Client Name</span>
+                <span id="confirm-name">—</span>
+              </div>
+              <div class="ref-row">
+                <span class="ref-label">Email</span>
+                <span id="confirm-email">—</span>
+              </div>
+              <div class="ref-row">
+                <span class="ref-label">Phone</span>
+                <span id="confirm-phone">—</span>
+              </div>
+              <div class="ref-row">
+                <span class="ref-label">Service Needed</span>
+                <span id="confirm-service">—</span>
+              </div>
+              <div class="ref-row ref-row-brief">
+                <span class="ref-label">Project Brief</span>
+                <p id="confirm-brief">—</p>
+              </div>
+            </div>
+
+            <div class="confirmation-actions">
+              <a id="confirm-whatsapp-link" href="https://wa.me/917550326555" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Send Reference on WhatsApp &nearr;
+              </a>
+              <a id="confirm-email-link" href="mailto:nkumarnaveen2005@gmail.com" class="btn btn-outline-navy">
+                Send via Email App
+              </a>
+              <button type="button" id="reset-enquiry-btn" class="btn btn-ghost">
+                Submit Another Enquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Details Section -->
+    <section class="section section-navy" id="contact">
+      <div class="container">
+        <div class="section-head section-head-light fade-in">
+          <span class="section-kicker section-kicker-gold">Direct Channels</span>
+          <h2>Connect with Nexora AI Solutions</h2>
+          <p>Reach out directly by phone, WhatsApp, email, or GitHub to discuss your website or applied AI initiative.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card fade-in">
+            <span class="contact-label">Location</span>
+            <h3>Chennai, Tamil Nadu</h3>
+            <p>Serving clients in Chennai, across India, and remotely worldwide.</p>
+          </div>
+
+          <div class="contact-card fade-in">
+            <span class="contact-label">Phone &amp; WhatsApp</span>
+            <h3><a href="tel:07550326555">+91 75503 26555</a></h3>
+            <p>Direct calls or instant WhatsApp project discussions.</p>
+            <div class="contact-card-links">
+              <a href="tel:07550326555" class="text-link-light">Call Now</a>
+              <a href="https://wa.me/917550326555" class="text-link-gold" target="_blank" rel="noopener noreferrer">WhatsApp Chat &nearr;</a>
+            </div>
+          </div>
+
+          <div class="contact-card fade-in">
+            <span class="contact-label">Email</span>
+            <h3><a href="mailto:nkumarnaveen2005@gmail.com">nkumarnaveen2005@gmail.com</a></h3>
+            <p>Send project RFPs, Figma links, or technical specifications.</p>
+            <div class="contact-card-links">
+              <a href="mailto:nkumarnaveen2005@gmail.com" class="text-link-gold">Compose Email &rarr;</a>
+            </div>
+          </div>
+
+          <div class="contact-card fade-in">
+            <span class="contact-label">Code &amp; Ecosystem</span>
+            <h3><a href="https://github.com/nkumarnaveen2005-blip" target="_blank" rel="noopener noreferrer">GitHub &amp; Digital Hub</a></h3>
+            <p>Inspect public repositories and navigate across Nexora properties.</p>
+            <div class="contact-card-links">
+              <a href="https://github.com/nkumarnaveen2005-blip" class="text-link-gold" target="_blank" rel="noopener noreferrer">GitHub Profile &nearr;</a>
+              <a href="https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/" class="text-link-light" target="_blank" rel="noopener noreferrer">Digital Hub &nearr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Nexora AI Solutions</span>
+        <p>Intelligent Web Platforms &amp; Applied AI Solutions. Founded by Naveen Kumar N &bull; Chennai, Tamil Nadu, India.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#web-development">Web Dev</a>
+        <a href="#ai-solutions">AI Solutions</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#enquiry">Request Quote</a>
+        <a href="https://nkumarnaveen2005-blip.github.io/nexora-digital-hub/" target="_blank" rel="noopener noreferrer">Nexora Digital Hub</a>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Nexora AI Solutions. All rights reserved.</span>
+        <span>Built with clean HTML, CSS &amp; JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Technical Scope Modal (Escape closes modal) -->
+  <div class="modal-backdrop" id="project-modal-backdrop" hidden>
+    <div
+      class="modal-dialog"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modal-category">Delivered Work</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+        <h4>Key Technical Deliverables</h4>
+        <ul id="modal-deliverables" class="modal-list"></ul>
+      </div>
+      <div class="modal-footer">
+        <a id="modal-live-link" href="#" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          Open Live Project &nearr;
+        </a>
+        <button type="button" class="btn btn-ghost" id="modal-dismiss">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
